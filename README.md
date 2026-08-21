@@ -1,5 +1,5 @@
 CS 230 Portfolio Reflection
-Briefly summarize The Gaming Room client and their software requirements.
+Briefly summarizing The Gaming Room client and their software requirements.
 
   The Gaming Room wanted to expand their Android game, Draw It or Lose It, into a web-based game that could work on different platforms. The game needed to         support multiple games, teams, and players while keeping names unique.
   
